@@ -58,18 +58,3 @@ sum(dpois(0:2,1))
 reject null if $n\geq 3$ (2 is not big enough, size is over 0.05)
 
 
-
-Now consider a specific alternative hypothesis, specifically
-$H_A\colon\lambda=\lambda_0$.  Find the minimum value of $\lambda_0$
-so that $\alpha\leqslant 0.05$ and $\beta\leqslant 0.2$.
-
-
-Need probability of correctly rejecting null to be over 0.8:
-
-```{r}
-1-sum(dpois(0:2,lambda=4.2))
-1-sum(dpois(0:2,lambda=4.3))
-```
-
-Value between 4.2 and 4.3
-
