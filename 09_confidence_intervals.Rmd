@@ -40,6 +40,10 @@ $H_0\colon\mu=\mu_0$, and fail to reject $H_0$, then we say that
 $\mu_0$ is inside the confidence interval.  Confidence intervals are
 given by `t.test()`:
 
+```{r resetdigitsoption, include=FALSE}
+options(digits = 7)
+```
+
 
 ```{r ttestshowsconf}
 t.test(x)
