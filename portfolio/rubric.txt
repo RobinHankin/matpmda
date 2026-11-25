@@ -36,6 +36,13 @@ one-sided or two-sided tests should be appropriate and justified.
 P-values should be given and interpreted both statistically and in the
 context of the data.
 
+Techniques must be verified: note that any statistical method taught
+in this module will have been repeatedly verified in lectures and
+during the tutorials, so you don't need to verify in-module techniques
+in the portfolio.  Techniques that have not been taught in the module
+may be used, but must be verified, and will come under greater
+scrutiny.
+
 
 Conclusions
 
