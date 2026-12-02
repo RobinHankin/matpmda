@@ -60,11 +60,23 @@ different information:
 ```{r summaryaovlight}
 summary(lm(speed~experiment, data=light))
 ```
-
 The format is very similar to that of scatterplot linear regression
 but the "intercept" is experiment "a" (R puts the factors in
 alphabetic order) and the other lines give the difference between
 experiment "a" and the other experiments "b" through "e".  The
 overall $p$-value of 0.00311 is the same as in `aov()`, because it
-refers to the same null.
+refers to the same null and the same observations.
+
+The `+0` construct from regression works here too, operating slightly
+differently when the independent variable (here `experiment`) is
+discrete:
+
+```{r summaryaovlight_plus_zero}
+summary(lm(speed~experiment+0, data=light))
+```
+
+The `+0` modifies the regression so each term is considered in
+isolation.  The $p$-value for each line is for the null that the mean
+is zero, clearly meaningless in this context.  The $p$-value at the
+bottom is for the null that **all** means are equal to zero.
 
