@@ -26,7 +26,9 @@ Methods and results
 A good portfolio will include all of the following:
 
 * One or two data visualisations (histogram, scattergraph, etc) to get
-  a feel for the data.
+  a feel for the data.  Course credit is gained by presenting
+  visualisations that add to the general understanding of the dataset
+  by complementing the formal analysis.
 * Statistical tests covered by the course material
 
 For the statistical tests, the test should be appropriate to the
