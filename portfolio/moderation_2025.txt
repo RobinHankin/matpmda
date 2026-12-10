@@ -1,0 +1,65 @@
+Ant
+
+I have finished marking the portfolios and am passing them to you for
+moderation, as per our conversation last week.  Some notes:
+
+* 88 students, 85 submissions, of which 73 were on time and 12 were
+late/extension.  Breakdown:
+
+40-49: 10
+50-59: 26
+60-69: 38
+70-79:  8
+80-84:  3
+
+* Overall I think they did reasonably well.  The choice of dataset was
+  a little disappointing with the majority of poor students choosing
+  fitbit-type datasets; the percentage of students who took the rubric
+  at face value and identified an "imaginative dataset amenable to
+  statistical analysis" was small.
+
+* Quite often my feedback says something like "chisq.test() used
+  without verification".  The rubric says that techniques which were
+  not part of the course were "allowed, but would come under greater
+  scrutiny [than methods which were taught]".  Many poor-to-middling
+  students used chisq.test() and binom.test() which had not been
+  taught in the course (chatGPT is strongly predisposed to suggest
+  these R functions).  I have said to them many many times that they
+  must verify any technique that they use; and the methods of the
+  course had in fact been verified repeatedly [by me in lectures, and
+  students in tutorials] so it was OK to use them in their portfolios.
+  But for students to use chisq.test(), they must verify that it is
+  correct.
+
+* I have not taught them Pearson's chi-square test for 2x2 contingency
+  tables (preferring the infinitely superior Fisher test).  But
+  chatGPT gives chisq.test() for a 2x2 table and many students have
+  used this uncritically.
+
+* Bayesian reasoning is often flawed with many students performing
+  nothing more than a calculation of conditional probability and then
+  somehow imputing subjective probability statements from this.
+  ChatGPT is primed to use Bayes's theorem for nothing more than this.
+  My feedback comment is typically that the analysis would be better
+  performed with a Fisher test than pseudo-Bayesian calculation.  I
+  have showed them many times that the beta distribution [being
+  conjugate to the binomial] is a good prior for Bernoulli variables,
+  and most of the students have submitted a reasonable attempt at
+  this.
+
+* Presumably another chatGPT artifact: students use beta(1,1) as a
+  subjective prior for a probability...I think chatGPT tends to use a
+  uniform prior but the students don't seem to understand what this
+  means.  Using a uniform prior is weird to say the least and is in
+  any event is extremely poor practice.
+
+* Under "Distinction" in the rubric it says: "succinct and apposite
+  critical evaluation of the techniques used and/or relevant
+  foundational issues [e.g. the frequentist paradigm itself]".  A few
+  students have taken this at face value and attempted to criticise
+  the frequentist paradigm.  It was a mistake including that as a
+  suggestion.  The students who have attempted to comment on
+  frequentist statistics did not make coherent comments.  I will
+  change the wording next year.
+
+

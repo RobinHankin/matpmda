@@ -1,0 +1,99 @@
+Ant
+
+I have finished marking the portfolios and am passing them to you for
+moderation, as per our conversation.  Some notes:
+
+MATPMDA has a highly variable intake, ranging from students with
+extensive R and statistical experience, to students with no experience
+of any command-line interface.
+
+* 55 students, 47 submissions.  Breakdown:
+
+0-39 : 7
+40-49: 4
+50-59: 11
+60-69: 12
+70-79: 11
+80-84: 2
+
+* Overall I think they did reasonably well.  The choice of dataset was
+  a little disappointing with the majority of poor students choosing
+  fitbit or daily expenses datasets.  And poor students using either
+  of these tended to get bogged down because the format of data that
+  they obtained from their app was not really suitable for analysis:
+  it contained many dozens of columns which they were unable to
+  transform into something useful.  However, the rubric did state
+  specifically that the dataset's being amenable to analysis would
+  attract course credit.
+
+  The percentage of students who took the rubric at face value and
+  identified an "*imaginative* dataset amenable to statistical
+  analysis" (my emphasis) was small.
+
+* Quite a few students failed to submit the PDF or HTML of their work
+  as required, submitting only the source in Rmd format.  In principle
+  I can knit this myself but make the PDF file, but in practice this
+  is impossible as the students know little about reproducible
+  standards.  I have marked these as zero as they did not satisfy the
+  requirements.  When I saw that several students had done this, I
+  sent an email exhorting them to submit the PDF file under the
+  late/extension tab to minimise late penalties.
+
+* The photographs were disappointing.  Last year, I got the impression
+  that many students put their heart and soul into capturing the
+  essence of their data.  This year I see a long, dreary procession of
+  unimaginative screenshots from their mobile phones or stock photos
+  from fansites.
+
+* The most important source of students losing marks was their not
+  demonstrating that they had learned the methods taught on the
+  course.  The most striking one was Bayesian reasoning which many
+  poorer students omitted [I covered the beta distribution, as
+  conjugate to the binomial; it is possible to plot a subjective prior
+  and a posterior in R in about 2 minutes].  I told them
+  repeatedly---through gritted teeth---in lectures and tutorials that
+  demonstrating Bayesian reasoning was "easy course credit".  Many
+  feedbacks end with something like "no Bayesian reasoning".  I feel
+  that attendance at during the final two or three weeks might have
+  something to do with this.
+
+* Many students, including some high-end, use Pearson's chi-squared to
+  analyse homogeneity of proportion in contingency tables.  I have not
+  taught them this.  My professional opinion is that Fisher's exact
+  test strictly dominates the chi-squared.  I have given students who
+  use chi-square in this context a mild penalty and somewhat curt
+  feedback "chi-squared test only asymptotic; use a Fisher test
+  instead".  The rubric says that techniques which were not part of
+  the course were "allowed, but would come under greater scrutiny
+  [than methods which were taught]".  chatGPT seems to prefer
+  chisq.test() for a 2x2 table and many students have used this
+  uncritically.
+
+* Some students have attempted to emulate my lecture example of
+  Bayesian reasoning that uses just two hypotheses.  But their
+  analysis is often flawed with many students performing nothing more
+  than a calculation of conditional probability and then somehow
+  imputing subjective probability statements from this.  ChatGPT is
+  primed to use Bayes's theorem for nothing more than this.  My
+  feedback comment is typically that the analysis would be better
+  performed with a Fisher test than pseudo-Bayesian calculation.
+
+* Presumably another chatGPT artifact: students use beta(1,1) as a
+  subjective prior for a probability.  I have told them explicitly not
+  to do this [if p is the probability of Man Utd winning a match, do
+  they *really* think that p=1e-44 is as credible as p=1/3?  I think
+  not].  AFAICS, chatGPT tends to use a uniform prior but the students
+  don't seem to understand what this means.  
+
+* Under "Distinction" in the rubric it says: "succinct and apposite
+  critical evaluation of the techniques used and/or relevant
+  foundational issues [e.g. the frequentist paradigm itself]".  Noone
+  has even attempted this.  It was a mistake including that as a
+  suggestion.  I encountered difficulty with this sentence last year
+  and intended to remove it for 2026 but due to an oversight it was
+  not deleted.  Next year the sentence reads "For a high distinction:
+  succinct and apposite critical engagement with the techniques used".
+
+* Many students, after failing to reject a null, would state that the
+  results "should be treated with caution due to the small number of
+  observations".  This is not an accurate assessment.
