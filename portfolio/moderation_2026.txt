@@ -37,7 +37,9 @@ of any command-line interface.
   standards.  I have marked these as zero as they did not satisfy the
   requirements.  When I saw that several students had done this, I
   sent an email exhorting them to submit the PDF file under the
-  late/extension tab to minimise late penalties.
+  late/extension tab to minimise late penalties.  Most of these
+  students submitted their PDF a day or so late and this attracted an
+  automatic late penalty.
 
 * The photographs were disappointing.  Last year, I got the impression
   that many students put their heart and soul into capturing the
@@ -91,8 +93,9 @@ of any command-line interface.
   has even attempted this.  It was a mistake including that as a
   suggestion.  I encountered difficulty with this sentence last year
   and intended to remove it for 2026 but due to an oversight it was
-  not deleted.  Next year the sentence reads "For a high distinction:
-  succinct and apposite critical engagement with the techniques used".
+  not deleted.  Next year the sentence will read "For a high
+  distinction: succinct and apposite critical engagement with the
+  techniques used".
 
 * Many students, after failing to reject a null, would state that the
   results "should be treated with caution due to the small number of
